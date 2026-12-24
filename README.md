@@ -21,9 +21,9 @@
 I build backend systems that hold up under real load, and AI agents that do useful work on small, local models. I'm doing my M.Tech in Product Design and Management at **IIIT Hyderabad** (May 2027), after a B.E. in AI and Data Science.
 
 - 🔭 **Working on:** AI agents for code (ReproAgent) and backend systems
-- 🌱 **Learning:** distributed systems, agent evaluation, getting more out of small models
+- 🌱 **Learning:** distributed systems, sandboxing of AI agents, GTM
 - 💞️ **Open to collaborate on:** AI agents, developer tools, backend and infra projects
-- 💼 **Looking for:** backend / AI engineering internships and full-time roles
+- 💼 **Looking for:** Backend / AI Engineering, APM and Founder's Office roles (internships and full-time)
 - 📫 **Reach me:** [product.rishabh@gmail.com](mailto:product.rishabh@gmail.com) or [LinkedIn](https://linkedin.com/in/rishabh1109)
 
 ---
