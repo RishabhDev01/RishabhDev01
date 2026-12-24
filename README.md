@@ -60,7 +60,7 @@ I build backend systems that hold up under real load, and AI agents that do usef
 
 ---
 
-## 🚀 Projects
+## 🚀 Notable projects
 
 ### 🤖 ReproAgent
 - Built a **bug-fixing agent** where **the harness, not the SLM**, controls each step: it reads a GitHub bug report, locates the faulty code by **fusing 4 retrieval signals** (BM25, embeddings, call graph, report mentions) at **51.9% hit@10**, and writes a fix.
