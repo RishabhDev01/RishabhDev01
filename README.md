@@ -18,7 +18,7 @@
 
 ## 👋 About me
 
-I build backend systems that hold up under real load, and AI agents that do useful work on small, local models. As **co-founder of Cooliewale**, I also led the product: designing our railway porter booking platform end to end and scaling it from **140 to 1,050 bookings/day** at Maha Kumbh Mela. The startup was incubated at **IIM Bangalore (NSRCEL)** and raised a **₹5 lakh pre-seed fund**. I'm doing my M.Tech in Product Design and Management at **IIIT Hyderabad** (May 2027), after a B.E. in AI and Data Science.
+I build backend systems that hold up under real load, and AI agents that do useful work on small, local models. As **co-founder of Cooliewale**, I also led the product: designing our railway porter booking platform end to end and scaling it from **140 to 1,050 bookings/day** at Maha Kumbh Mela. I'm doing my M.Tech in Product Design and Management at **IIIT Hyderabad** (May 2027), after a B.E. in AI and Data Science.
 
 - 🔭 **Working on:** AI agents for code (ReproAgent) and backend systems
 - 🌱 **Learning:** distributed systems, sandboxing of AI agents, GTM
