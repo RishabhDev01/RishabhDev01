@@ -87,10 +87,22 @@ I build backend systems that hold up under real load, and AI agents that do usef
   </picture>
 </p>
 
-#### Contribution calendar & recent commit stats
+#### Contribution calendar
 <p align="center">
-  <img src="./assets/metrics-calendar.svg" alt="Contribution calendar" width="49%">
-  <img src="./assets/metrics-habits.svg" alt="Recent commit habits" width="49%">
+  <img src="./assets/metrics-calendar.svg" alt="Contribution calendar">
+</p>
+
+#### Commit stats
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details and contributions" width="100%">
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%">
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by time of day" width="49%">
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" width="49%">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%">
 </p>
 
 #### ⚡ Recent activity
