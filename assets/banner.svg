@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Rishabh Singh, Backend and AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="55%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36bcf7"/>
+      <stop offset="100%" stop-color="#7ee8a2"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name { font: 700 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+      .role { font: 500 26px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); }
+      .meta { font: 400 18px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #c9d6df; }
+      .code { font: 500 16px 'Consolas', 'Courier New', monospace; fill: #36bcf7; fill-opacity: 0.55; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .slide { animation: slide 1s ease-out both; }
+      @keyframes slide { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+
+  <!-- decorative nodes (left) -->
+  <g stroke="#36bcf7" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M70 70 L150 120 L90 190 L170 230"/>
+    <path d="M150 120 L230 90"/>
+  </g>
+  <g fill="#36bcf7">
+    <circle class="pulse" cx="70" cy="70" r="6"/>
+    <circle cx="150" cy="120" r="8"/>
+    <circle class="pulse" cx="90" cy="190" r="6"/>
+    <circle cx="170" cy="230" r="5"/>
+    <circle class="pulse" cx="230" cy="90" r="5"/>
+  </g>
+
+  <!-- decorative code (right) -->
+  <text class="code" x="900" y="78">await outbox.publish(msg)</text>
+  <text class="code" x="930" y="108">agent.locate(bug_report)</text>
+  <text class="code" x="985" y="150">hit@10 = 0.519</text>
+  <text class="code" x="960" y="246">bookings/day: 1050</text>
+
+  <g class="slide">
+    <text class="name" x="600" y="128" text-anchor="middle">Rishabh Singh</text>
+    <text class="role" x="600" y="174" text-anchor="middle">Backend &amp; AI Engineer</text>
+    <text class="meta" x="600" y="214" text-anchor="middle">M.Tech @ IIIT Hyderabad  ·  Co-founder &amp; Founding Engineer @ Cooliewale</text>
+  </g>
+  <rect x="520" y="232" width="160" height="4" rx="2" fill="url(#accent)"/>
+</svg>
