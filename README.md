@@ -105,10 +105,6 @@ I build backend systems that hold up under real load, and AI agents that do usef
   <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%">
 </p>
 
-#### ⚡ Recent activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
 ---
 
 ## 🏆 Achievements
