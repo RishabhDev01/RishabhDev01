@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Rishabh Singh, Backend & AI Engineer" width="100%">
+  <img src="./assets/banner.svg" alt="Rishabh Singh, Backend & AI Engineer, Product Builder" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/RishabhDev01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=Backend+%26+AI+Engineer;Co-founder+%26+Founding+Engineer+%40+Cooliewale;Building+AI+agents+on+small%2C+local+models;M.Tech+%40+IIIT+Hyderabad" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Backend+%26+AI+Engineer+%C2%B7+Product+Builder;Co-founder+%26+Founding+Engineer+%40+Cooliewale;Took+a+startup+from+140+to+1%2C050+bookings%2Fday;Building+AI+agents+on+small%2C+local+models;M.Tech+Product+Design+%26+Mgmt+%40+IIIT+Hyderabad" alt="Typing SVG">
   </a>
 </p>
 
@@ -18,11 +18,11 @@
 
 ## 👋 About me
 
-I build backend systems that hold up under real load, and AI agents that do useful work on small, local models. I'm doing my M.Tech in Product Design and Management at **IIIT Hyderabad** (May 2027), after a B.E. in AI and Data Science.
+I build backend systems that hold up under real load, and AI agents that do useful work on small, local models. As **co-founder of Cooliewale**, I also led the product: designing our railway porter booking platform end to end and scaling it from **140 to 1,050 bookings/day** at Maha Kumbh Mela. The startup was incubated at **IIM Bangalore (NSRCEL)** and raised a **₹5 lakh pre-seed fund**. I'm doing my M.Tech in Product Design and Management at **IIIT Hyderabad** (May 2027), after a B.E. in AI and Data Science.
 
 - 🔭 **Working on:** AI agents for code (ReproAgent) and backend systems
 - 🌱 **Learning:** distributed systems, sandboxing of AI agents, GTM
-- 💞️ **Open to collaborate on:** AI agents, developer tools, backend and infra projects
+- 💞️ **Open to collaborate on:** AI agents, developer tools, backend and infra projects, and 0→1 products
 - 💼 **Looking for:** Backend / AI Engineering, APM and Founder's Office roles (internships and full-time)
 - 📫 **Reach me:** [product.rishabh@gmail.com](mailto:product.rishabh@gmail.com) or [LinkedIn](https://linkedin.com/in/rishabh1109)
 
